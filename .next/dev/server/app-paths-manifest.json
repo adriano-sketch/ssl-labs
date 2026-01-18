@@ -1,0 +1,4 @@
+{
+  "/api/ssl-labs/route": "app/api/ssl-labs/route.js",
+  "/page": "app/page.js"
+}
